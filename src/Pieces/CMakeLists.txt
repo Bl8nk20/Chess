@@ -1,0 +1,2 @@
+add_subdirectory(Base_Piece)
+add_subdirectory(Bishop)

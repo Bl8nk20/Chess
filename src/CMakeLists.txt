@@ -1,0 +1,5 @@
+add_subdirectory(Position)
+add_subdirectory(Player)
+add_subdirectory(Pieces)
+add_subdirectory(Board)
+add_subdirectory(Game)
