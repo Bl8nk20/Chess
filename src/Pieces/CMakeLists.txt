@@ -1,2 +1,7 @@
 add_subdirectory(Base_Piece)
 add_subdirectory(Bishop)
+add_subdirectory(King)
+add_subdirectory(Knight)
+add_subdirectory(Pawn)
+add_subdirectory(Queen)
+add_subdirectory(Rook)

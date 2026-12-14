@@ -12,8 +12,8 @@ add_library(${CHESS_PIECE_BASE_PIECE}
 target_link_libraries(
     ${CHESS_PIECE_BASE_PIECE}
     INTERFACE 
-    CHESS_PLAYER
-    CHESS_POSITION
+    Player
+    Position
 )
 
 target_include_directories(
