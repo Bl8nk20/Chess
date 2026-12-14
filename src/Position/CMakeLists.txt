@@ -1,7 +1,7 @@
 set(CHESS_POSITION Position)
 
 set(LIB_POSITION_Headers
-    include/${CHESS_POSITION}/position.hpp
+    include/${CHESS_POSITION}/IPosition.hpp
 )
 
 add_library(${CHESS_POSITION}
