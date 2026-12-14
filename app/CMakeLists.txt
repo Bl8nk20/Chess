@@ -11,7 +11,6 @@ add_executable(${EXECUTABLE_NAME} ${APP_SOURCE})
     # hier weitere Libraries hinzufügen...
 #)
 
-
 if(${ENABLE_WARNINGS})
     target_set_warnings(
         TARGET
