@@ -17,7 +17,7 @@ target_link_libraries(${CHESS_GAME}
     PUBLIC 
     Position
     Player
-    BOARD
+    Board
 )
 
 target_include_directories(${CHESS_GAME} INTERFACE include)
