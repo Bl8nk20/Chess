@@ -9,10 +9,7 @@ namespace chess::piece{
         IBishop(player::IPlayer* player, 
                 const std::string& icon, 
                 position::Position position) : IBasePiece(player, icon, position){};
-        
-        void move() override {
-            // Implement the movement logic for the Bishop piece
-        }
+        bool isValidMove(const position::Position& newPosition);
     };
 }
 

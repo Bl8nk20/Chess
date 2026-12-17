@@ -20,11 +20,12 @@ namespace chess::piece{
                                                   icon(icon), 
                                                   position(position){};
         
-        virtual void move() = 0;
+        ~IBasePiece() = default;
+        virtual bool isValidMove(const position::Position& newPosition) = 0;
         
         // Getter and Setter for position and icon
-        void setPosition(int x, int y){
-            this->position.setPosition(x, y);
+        void setPosition(position::Position newPosition) {
+            this->position.setPosition(newPosition);
         }
         const position::Position& getPosition() const {
             return this->position;
@@ -40,6 +41,20 @@ namespace chess::piece{
         }
         player::IPlayer* getPlayer() const {
             return this->player;
+        }
+        void setValue(std::size_t value){
+            this->value = value;
+        }
+        std::size_t getValue() const {
+            return this->value;
+        }
+        
+        virtual void move(position::Position newPosition){
+            if (!player->isCurrentTurn() || !isValidMove(newPosition)) {
+                return; // Not the player's turn or invalid move, do not move
+            }
+
+            this->position.setPosition(newPosition);
         }
     };
 }
